@@ -1,0 +1,28 @@
+/* Common styles */
+.app {
+  height: 100vh;
+  padding: 40px;
+  text-align: center;
+  transition: all 0.3s ease;
+  font-family: Arial, sans-serif;
+}
+
+/* Light Theme */
+.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Dark Theme */
+.dark {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* Button */
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
